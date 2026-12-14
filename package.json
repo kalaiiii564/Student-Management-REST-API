@@ -1,0 +1,30 @@
+{
+  "name": "student-management-rest-api",
+  "version": "1.0.0",
+  "description": "Full-stack Student Management REST API built with Node.js, Express.js, MySQL, and a modern academic admin dashboard.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node src/scripts/initDb.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mysql",
+    "rest-api",
+    "student-management",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.11.5"
+  }
+}
